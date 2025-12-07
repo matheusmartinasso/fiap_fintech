@@ -1,0 +1,89 @@
+body {
+    height: 100vh;
+    background-color: #d9dde1;
+}
+
+.left-panel, .center-panel, .right-panel {
+    height: 100vh;
+}
+
+.left-panel {
+    background-color: #bfc5cc;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Georgia", serif;
+}
+
+.left-panel h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.slogan {
+    font-size: 20px;
+    text-align: center;
+}
+
+.center-panel {
+    background-color: #cfd5da;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+}
+
+.right-panel {
+    background-color: #bfc5cc;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+}
+
+.action-btn {
+    background-color: #f0f0f0;
+    padding: 12px 18px;
+    border-radius: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.action-btn:hover {
+    background-color: #e4e4e4;
+}
+
+.login-btn {
+    width: 100%;
+    background-color: #a7b2bb;
+    border: none;
+    padding: 12px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.login-btn:hover {
+    background-color: #8f99a1;
+}
+
+.create-link {
+    margin-top: 12px;
+    text-align: center;
+    display: block;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.tagline {
+    font-size: 18px;
+}
